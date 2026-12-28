@@ -1,4 +1,4 @@
-// Tiene una copia di «MARIOLAND» per giocare senza internet. Tocca solo i suoi file.
+// Tiene una copia di «MARIOLAND PARTY» per giocare senza internet. Tocca solo i suoi file.
 const CACHE = 'vacanze-1', FILES = ['vacanze.html', 'vacanze.webmanifest', 'icona-192.png', 'icona-512.png'];
 self.addEventListener('install', (e) => { self.skipWaiting(); e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES))); });
 self.addEventListener('activate', (e) => e.waitUntil(self.clients.claim()));
